@@ -1,5 +1,6 @@
 ## Research-Thesis-TADS-Net
-#Online Leaf Disease Detection by Creating Lightweight Texture-Aware Dual-Stream (TADS) CNN with Attention Mechanism.
+# Online Leaf Disease Detection by Creating Lightweight Texture-Aware Dual-Stream (TADS) CNN with Attention Mechanism.
+
 Leaf spot diseases can have serious impacts on both yield and quality of onions.
 Effective and rapid automatic plant disease detection is therefore highly desirable.
 Deep learning has proven to be highly effective in detecting plant diseases. How
